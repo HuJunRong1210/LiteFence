@@ -1,0 +1,15 @@
+# Runtime configuration & temporary files
+config.json
+config.json.tmp
+
+# Build artifacts (distributed via GitHub Releases or built locally via build.bat)
+LiteFence.exe
+*.pdb
+*.obj
+
+# IDE / Editor files
+.vs/
+*.user
+*.suo
+bin/
+obj/
